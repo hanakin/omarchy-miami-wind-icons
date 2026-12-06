@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
   <title>Neovim</title>
-  <desc>Neovim's mark in the theme's colors: an N folded from three bands, the left upright in the main color and the diagonal and right upright in the highlight, with a hard shadow. The mark is by Jason Long, CC BY 3.0.</desc>
+  <desc>Neovim's mark in the Miami Wind colors: an N folded from three bands, the left upright in the main color and the diagonal and right upright in the highlight, with a hard shadow. The mark is by Jason Long, CC BY 3.0.</desc>
   <defs>
     <linearGradient id="main" x1="0" y1="0" x2="0" y2="1">
       <stop stop-color="#ec4899"/>

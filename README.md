@@ -10,7 +10,6 @@ omarchy icons install https://github.com/hanakin/omarchy-miami-wind-icons
 ```
 
 This command clones the repository into `~/.config/omarchy/icons/miami-wind` and selects `miami-wind` as the active icon set.
-Use it after the first icon set PR has merged.
 
 To switch back to Papercraft:
 
