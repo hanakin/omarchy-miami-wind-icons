@@ -9,8 +9,8 @@
   </defs>
   <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
     <!-- The window; one hard shadow, as Hype's slides. -->
-    <rect x="76" y="92" width="360" height="328" rx="22" fill="#1e1e2e" transform="translate(0 8)"/>
-    <rect x="76" y="92" width="360" height="328" rx="22" fill="#1e1e2e" stroke="#1e1e2e" stroke-width="3"/>
+    <rect x="76" y="92" width="360" height="328" rx="22" fill="#0f0f17" transform="translate(0 8)"/>
+    <rect x="76" y="92" width="360" height="328" rx="22" fill="#1e1e2e" stroke="#585b70" stroke-width="3"/>
     <!-- The prompt. -->
     <path d="M140 176L234 252L140 328" fill="none" stroke="#0f0f17" stroke-width="44" stroke-linecap="round" stroke-linejoin="round" transform="translate(0 8)"/>
     <path d="M140 176L234 252L140 328" fill="none" stroke="url(#main)" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
